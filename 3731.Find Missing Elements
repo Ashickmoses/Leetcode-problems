@@ -7,7 +7,7 @@ class Solution {
             }
             if(nums[i]<min){
                 min=nums[i];
-            }}
+            }}   
             List<Integer> ans=new ArrayList<>();
             for(int k=min;k<=max;k++){
                 boolean found=false;
